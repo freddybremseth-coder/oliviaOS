@@ -109,7 +109,7 @@ const translations: Record<string, Record<Language, string>> = {
 
   // Profitability Dashboard
   profitability_overview: { en: 'Profitability Overview', no: 'Lønnsomhetsoversikt', es: 'Resumen de Rentabilidad', it: 'Panoramica della Redditività', fr: 'Aperçu de la Rentabilité', de: 'Rentabilitätsübersicht', sv: 'Lönsamhetsöversikt', ru: 'Обзор рентабельности' },
-  economic_result_for: { en: 'Economic result for DonaAnna.com', no: 'Økonomisk resultat for DonaAnna.com', es: 'Resultado económico para DonaAnna.com', it: 'Risultato economico per DonaAnna.com', fr: 'Résultat économique pour DonaAnna.com', de: 'Wirtschaftliches Ergebnis für DonaAnna.com', sv: 'Ekonomiskt resultat för DonaAnna.com', ru: 'Экономический результат для DonaAnna.com' },
+  economic_result_for: { en: 'Economic result for the farm business', no: 'Økonomisk resultat for gårdsdriften', es: 'Resultado económico de la explotación', it: 'Risultato economico dell’azienda agricola', fr: 'Résultat économique de l’exploitation', de: 'Wirtschaftliches Ergebnis des Betriebs', sv: 'Ekonomiskt resultat för gården', ru: 'Экономический результат хозяйства' },
   this_year: { en: 'This Year', no: 'Dette året', es: 'Este Año', it: 'Quest\'anno', fr: 'Cette Année', de: 'Dieses Jahr', sv: 'Detta År', ru: 'Этот год' },
   total_revenue: { en: 'Total Revenue', no: 'Total omsetning', es: 'Ingresos Totales', it: 'Entrate Totali', fr: 'Revenus Totaux', de: 'Gesamtumsatz', sv: 'Totala Intäkter', ru: 'Общий доход' },
   total_costs: { en: 'Total Costs', no: 'Totale kostnader', es: 'Costos Totales', it: 'Costi Totali', fr: 'Coûts Totaux', de: 'Gesamtkosten', sv: 'Totala Kostnader', ru: 'Общие затраты' },

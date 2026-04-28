@@ -227,7 +227,7 @@ export interface RevenueItem {
   category: RevenueCategory;
   amount: number; // Positive value
   description: string;
-  product: string; // e.g., "Dona Anna EVOO 500ml", "Balsamico Bianco"
+  product: string; // e.g., "EVOO 500ml", "Table olives"
   unitsSold: number;
   pricePerUnit: number;
   batchId?: string; // Optional: link revenue to a production batch
@@ -304,4 +304,3 @@ export interface SubsidyIncome {
   amount: number;        // EUR
   description: string;
 }
-
